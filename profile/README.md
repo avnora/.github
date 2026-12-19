@@ -1,43 +1,46 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/avnora/.github/main/profile/assets/banner-dark.png">
-  <img alt="Avnora. Engineering What’s Next." src="https://raw.githubusercontent.com/avnora/.github/main/profile/assets/banner-light.png" width="100%">
-</picture>
+<p align="center">
+  <img alt="Avnora" src="https://raw.githubusercontent.com/avnora/.github/main/profile/assets/avnora-logo.svg" width="240">
+</p>
 
-## One way of working, across every language you ship
+# Avnora
 
-Avnora is open-source technology infrastructure: frameworks and developer tools for PHP, JavaScript, Python and Go that make software development simpler, faster and more powerful. Every project follows the same conventions and the same documentation standard, so what you learn in one carries into the next.
+**Engineering What's Next.**
 
-### Frameworks
+Avnora is an open-source ecosystem of frameworks and developer tools for PHP, JavaScript, Python, Go, Rust, mobile, and the web. Every project follows the same conventions, architecture, and documentation standard, so what you learn in one carries into the next.
 
-| Project | What it is for | Status |
+## Ecosystem
+
+| Project | Repository | What it is for |
 |---|---|---|
-| **AvnoraPHP** | PHP framework | Planned |
-| **AvnoraJS** | JavaScript framework | Planned |
-| **AvnoraPy** | Python framework | Planned |
-| **AvnoraGo** | Go framework | Planned |
+| **AvnoraPHP** | [php-framework](https://github.com/avnora/php-framework) | PHP web framework |
+| **AvnoraJS** | [js-framework](https://github.com/avnora/js-framework) | JavaScript web framework |
+| **AvnoraPy** | [py-framework](https://github.com/avnora/py-framework) | Python web framework |
+| **AvnoraGo** | [go-framework](https://github.com/avnora/go-framework) | Go web framework |
+| **AvnoraMobile** | [avnora-mobile](https://github.com/avnora/avnora-mobile) | Cross-platform mobile framework |
+| **AvnoraRust** | [avnora-rust](https://github.com/avnora/avnora-rust) | Rust web framework |
+| **AvnoraUI** | [avnora-ui](https://github.com/avnora/avnora-ui) | Design tokens and UI components |
+| **AvnoraCLI** | [avnora-cli](https://github.com/avnora/avnora-cli) | Command-line toolkit |
 
-### Tools
+### Application Libraries
 
-| Project | What it is for | Status |
+| Project | Repository | What it is for |
 |---|---|---|
-| **AvnoraDB** | Database toolkit | Planned |
-| **AvnoraQueue** | Background jobs | Planned |
-| **AvnoraCache** | Caching | Planned |
-| **AvnoraAuth** | Authentication | Planned |
-| **AvnoraMail** | Email utilities | Planned |
-| **AvnoraCLI** | Command-line interface | Planned |
-| **AvnoraTest** | Testing toolkit | Planned |
-| **AvnoraDocs** | Documentation tools | Planned |
+| **AvnoraAuth** | [avnora-auth](https://github.com/avnora/avnora-auth) | Authentication and authorization |
+| **AvnoraCache** | [avnora-cache](https://github.com/avnora/avnora-cache) | Caching |
+| **AvnoraDB** | [avnora-db](https://github.com/avnora/avnora-db) | Database toolkit |
+| **AvnoraDocs** | [avnora-docs](https://github.com/avnora/avnora-docs) | Documentation tools |
+| **AvnoraMail** | [avnora-mail](https://github.com/avnora/avnora-mail) | Email utilities |
+| **AvnoraQueue** | [avnora-queue](https://github.com/avnora/avnora-queue) | Background jobs and queues |
+| **AvnoraTest** | [avnora-test](https://github.com/avnora/avnora-test) | Testing toolkit |
 
-**Planned** means design work only. **Experimental** means you can try it, and the API may change. **Stable** means it follows semantic versioning and ships with upgrade guides.
+## One way of working
 
-### What we hold ourselves to
-
+- Shared conventions across every language and runtime.
+- Core capabilities live inside each framework.
 - No release without tests and a changelog.
-- Benchmarks are published with the method used to measure them.
 - Every breaking change ships with an upgrade guide.
 - Design decisions are discussed in the open before they are made.
 
-### Take part
+## Take part
 
 Read the [contributing guide](https://github.com/avnora/.github/blob/main/CONTRIBUTING.md), or [join a discussion](https://github.com/avnora/.github/discussions). Found a security problem? Please [report it privately](https://github.com/avnora/.github/blob/main/SECURITY.md).
