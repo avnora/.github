@@ -1,0 +1,45 @@
+name: Feature request
+description: A problem you would like an Avnora project to solve.
+title: "[Feature]: "
+labels: ["feature", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell us about the problem before the solution. For large or open-ended ideas, start a discussion instead.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      placeholder: When I do this, I have to work around that.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to happen?
+      description: Code showing how you would use it helps a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What have you tried or considered?
+  - type: dropdown
+    id: breaking
+    attributes:
+      label: Would this break existing code?
+      options:
+        - Probably not
+        - Probably
+        - I don’t know
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send it
+      options:
+        - label: I searched the existing issues and discussions.
+          required: true
+        - label: I would like to help build it.

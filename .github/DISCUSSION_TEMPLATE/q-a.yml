@@ -1,0 +1,32 @@
+body:
+  - type: dropdown
+    id: project
+    attributes:
+      label: Which project are you using?
+      options:
+        - AvnoraPHP
+        - AvnoraJS
+        - AvnoraPy
+        - AvnoraGo
+        - AvnoraDB
+        - AvnoraQueue
+        - AvnoraCache
+        - AvnoraAuth
+        - AvnoraMail
+        - AvnoraCLI
+        - AvnoraTest
+        - AvnoraDocs
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What are you trying to do, and what have you tried?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version

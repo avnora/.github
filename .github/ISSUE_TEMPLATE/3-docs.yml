@@ -1,0 +1,23 @@
+name: Documentation
+description: Something is missing, wrong or hard to follow.
+title: "[Docs]: "
+labels: ["documentation", "needs triage"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Which page?
+      description: Paste a link or the page title.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is the problem?
+      description: What were you looking for, and where did you get stuck?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: How would you improve it?

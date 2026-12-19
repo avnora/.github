@@ -1,0 +1,52 @@
+name: Bug report
+description: Something does not work the way the documentation says it should.
+title: "[Bug]: "
+labels: ["bug", "needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting this. A small example that shows the problem is the fastest way to a fix.
+        **Security problem?** Please report it privately from the repository’s Security tab instead.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: Include the full error message if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can we reproduce it?
+      description: The shortest code or list of steps that shows the problem. This is shown as code, so you don’t need backticks.
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The Avnora project version, and the language version.
+      placeholder: "php-framework 0.0.0, PHP 8.0"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system
+      placeholder: "Windows 11, macOS 15, Ubuntu 24.04"
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send it
+      options:
+        - label: I searched the existing issues.
+          required: true
+        - label: I would like to work on a fix.

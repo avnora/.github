@@ -1,0 +1,41 @@
+title: "[Idea]: "
+labels: ["idea"]
+body:
+  - type: dropdown
+    id: project
+    attributes:
+      label: Which project is this about?
+      options:
+        - The whole ecosystem
+        - AvnoraPHP
+        - AvnoraJS
+        - AvnoraPy
+        - AvnoraGo
+        - AvnoraDB
+        - AvnoraQueue
+        - AvnoraCache
+        - AvnoraAuth
+        - AvnoraMail
+        - AvnoraCLI
+        - AvnoraTest
+        - AvnoraDocs
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does it solve?
+      description: Who has this problem, and how often?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+    validations:
+      required: true
+  - type: textarea
+    id: downsides
+    attributes:
+      label: What could go wrong?
+      description: Costs, breaking changes, or reasons not to do it.

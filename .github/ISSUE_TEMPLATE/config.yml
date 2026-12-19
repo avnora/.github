@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/avnora/.github/discussions/categories/q-a
+    about: Get help with using an Avnora project.
+  - name: Share an idea
+    url: https://github.com/avnora/.github/discussions/categories/ideas
+    about: Talk through a larger change before it becomes an issue.
